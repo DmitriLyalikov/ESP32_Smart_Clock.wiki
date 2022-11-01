@@ -7,3 +7,5 @@ Instead of reflashing with menuconfig utility, it would be convenient for the sy
 
 Upon committing these changes, esp_restart would be called and would reinitialize with these new settings. This must guarantee microcontroller can reset all hardware back to initial state and reconfigure. 
 
+Menuconfig controls the setting of Macros only, which are set during compilation (preprocessing). This means that user defined or default macros are only changed via menuconfig. At runtime, a function can be called to overrride over BLE to change these settings however. This will be the design
+
